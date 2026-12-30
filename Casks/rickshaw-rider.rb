@@ -1,6 +1,6 @@
 cask "rickshaw-rider" do
-  version "1.8.0"
-  sha256 "f934c7e9610120d4fd7dcff1f792c785fb08e7bedffa5f3aea1ddf3233db64f3"
+  version "1.9.0"
+  sha256 "ee1bb6d75d241f0648d7ed28b42542fc2f3a8eeb3e20bd38679c921c52643b59"
 
   url "https://github.com/shankyty/rickshaw-rider/releases/download/v#{version}/RickshawRider.dmg"
   name "Rickshaw Rider"
